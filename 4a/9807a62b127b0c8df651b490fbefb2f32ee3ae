@@ -1,0 +1,23 @@
+src/dns_aid/core/validator.py
+  s_4b90615a19d8fe::t_a1ac3fd887b282 179-180,197-201,206-209,246,249-250,263-266
+tests/unit/test_validator.py
+  s_4b90615a19d8fe::t_d6bcd4d2b325f0 233-255
+tests/unit/test_verify_cap_digest.py
+  s_4b90615a19d8fe::t_5bffeae4f3220f 382-384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a9807a62b127b0c8df651b490fbefb2f32ee3ae",
+  "prompts": {},
+  "sessions": {
+    "s_4b90615a19d8fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c36976e0-42f0-4ef3-96f2-f86477b27440",
+        "model": "claude-mythos-5-2"
+      },
+      "human_author": "BlueT - Matthew Lien - 練喆明 <BlueT@BlueT.org>"
+    }
+  }
+}
